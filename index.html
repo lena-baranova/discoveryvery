@@ -38,6 +38,21 @@ table{width:100%;border-collapse:collapse;font-size:15px}
 td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
 th{color:var(--muted);font-weight:600}
 .cta{text-align:center;padding:64px 0}
+.hero{display:grid;grid-template-columns:1.2fr .8fr;gap:24px;align-items:center}
+.hero-text{min-width:0}
+.ball-wrap{position:relative;display:flex;justify-content:center}
+.ball-wrap img{width:100%;max-width:400px;aspect-ratio:1;object-fit:cover;border-radius:50%;box-shadow:0 24px 60px rgba(109,60,240,.4),inset 0 0 0 1px rgba(255,255,255,.2)}
+@media (max-width:760px){.hero{grid-template-columns:1fr}.ball-wrap{order:-1}.ball-wrap img{max-width:220px}}
+.dark{background:#0b0a10;color:#f3f0fa;border-radius:28px;position:relative;overflow:hidden}
+.prism{padding:48px 28px;margin:24px 0;text-align:center}
+.prism{padding:0 0 40px}.prism img{width:100%;height:auto;display:block;margin:0 0 20px;aspect-ratio:2.2;object-fit:cover}.prism h2,.prism p{padding:0 24px}
+.prism h2{margin:0 0 6px}.prism p{color:#b9b3c9;margin:0}
+.cta.dark{padding:80px 24px;margin:24px 0 32px}
+.cta.dark{background:#0b0a10 url(img/cymatics.jpg) center/cover}.cta.dark::before{content:"";position:absolute;inset:0;background:rgba(11,10,16,.72)}
+.cta.dark > *{position:relative}
+.cta.dark p{color:#c9c3d8}
+.cta.dark .btn{background:#fff;color:#16131f}
+
 .cta p{color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </style>
@@ -50,11 +65,14 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
 </header>
 
 <div class="hero">
+<div class="hero-text">
   <h1>Hear the local beat<br>before you launch 🪩</h1>
   <p>Entering a new country? A local researcher finds your customers, runs 10 interviews in their language, and hands you clear insights in English. Two weeks, fixed price, no recruiting headaches.</p>
   <a class="btn" href="#contact">Book your sprint</a>
   &nbsp; <a class="btn ghost" href="#pricing">See pricing</a>
   <div class="flags">🇩🇪 Germany · 🇦🇹 Austria · 🇨🇭 Switzerland · 🇹🇷 Turkey · 🇰🇿 Kazakhstan · 🇺🇿 Uzbekistan</div>
+</div>
+<div class="ball-wrap"><img src="img/disco.jpg" alt="Close-up of a purple and gold disco ball"></div>
 </div>
 
 <section>
@@ -110,6 +128,12 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
   </div>
 </section>
 
+<div class="dark prism">
+  <img src="img/prism.jpg" alt="A glass cube splitting a beam of light into a rainbow">
+  <h2>One question in. Every local colour out.</h2>
+  <p>Your brief goes through the prism of local researchers and comes back as real customer voices.</p>
+</div>
+
 <section id="areas">
   <h2>Areas we play</h2>
   <div class="grid">
@@ -128,7 +152,7 @@ footer{border-top:1px solid var(--line);padding:24px 0;color:var(--muted);font-s
   <a class="btn ghost" href="mailto:barankeegnu@gmail.com?subject=Researcher%20application">Join as a researcher</a>
 </section>
 
-<div class="cta" id="contact">
+<div class="cta dark" id="contact">
   <h2>Ready to hit the floor?</h2>
   <p>Tell us your product and target country. We reply within one business day.</p>
   <a class="btn" href="mailto:barankeegnu@gmail.com?subject=Discovery%20sprint">barankeegnu@gmail.com</a>
